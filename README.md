@@ -15,6 +15,18 @@ JobTrack est une application web locale pour suivre ses candidatures (stage, alt
 - Export CSV, lisible dans Excel
 - Interface en français et en anglais
 
+### Aperçu
+
+Les candidatures affichées sont fictives.
+
+![Tableau de bord avec trois candidatures à relancer, en rouge](captures/tableau-de-bord.png)
+
+![Liste des candidatures avec les filtres par statut et par contrat](captures/candidatures.png)
+
+![Fiche d'une candidature avec l'historique des relances](captures/fiche.png)
+
+![Statistiques et répartition par statut](captures/statistiques.png)
+
 ### Installation avec XAMPP (Windows)
 
 1. Installe [XAMPP](https://www.apachefriends.org/fr/index.html), avec PHP 8.0 ou plus récent.
@@ -62,6 +74,12 @@ JobTrack is a local web app to track job applications (internship, apprenticeshi
 - Statistics: applications, interviews, response rate
 - CSV export that opens in Excel
 - French and English interface (French by default, use the FR/EN button)
+
+### Preview
+
+The applications shown are made up.
+
+![Dashboard with three applications to follow up, in red](captures/dashboard-en.png)
 
 ### Setup with XAMPP (Windows)
 
