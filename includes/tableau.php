@@ -17,8 +17,13 @@
     <?php foreach ($lignes as $c): $rouge = est_a_relancer($c); ?>
         <tr<?= $rouge ? ' class="a-relancer"' : '' ?>>
             <td>
-                <a class="entreprise" href="modifier.php?id=<?= $c['id'] ?>"><?= h($c['entreprise']) ?></a>
-                <span class="discret"><?= h($c['poste'] . ($c['ville'] !== '' ? ', ' . $c['ville'] : '')) ?></span>
+                <div class="identite">
+                    <?= pastille($c['entreprise']) ?>
+                    <div>
+                        <a class="entreprise" href="modifier.php?id=<?= $c['id'] ?>"><?= h($c['entreprise']) ?></a>
+                        <span class="discret"><?= h($c['poste'] . ($c['ville'] !== '' ? ', ' . $c['ville'] : '')) ?></span>
+                    </div>
+                </div>
             </td>
             <td><?= h(t('contrat_' . $c['contrat'])) ?></td>
             <td class="date"><?= h(afficher_date($c['date_envoi'])) ?></td>

@@ -39,6 +39,15 @@ function afficher_date(string $date): string
     return date($langue === 'fr' ? 'd/m/Y' : 'j M Y', strtotime($date));
 }
 
+/** Pastille ronde avec les initiales de l'entreprise ; la même entreprise garde la même teinte. */
+function pastille(string $entreprise): string
+{
+    $mots = preg_split('/[^\p{L}\p{N}]+/u', $entreprise, -1, PREG_SPLIT_NO_EMPTY) ?: ['?'];
+    $initiales = mb_substr($mots[0], 0, 1) . (count($mots) > 1 ? mb_substr(end($mots), 0, 1) : '');
+    $teinte = crc32($entreprise) % 5 + 1;
+    return '<span class="pastille teinte-' . $teinte . '" aria-hidden="true">' . h(mb_strtoupper($initiales)) . '</span>';
+}
+
 function champ_jeton(): string
 {
     return '<input type="hidden" name="jeton" value="' . h($_SESSION['jeton']) . '">';
