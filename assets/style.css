@@ -159,7 +159,7 @@ td .alerte { margin: 3px 0; }
 /* Statistiques */
 .chiffres { display: flex; flex-wrap: wrap; gap: 24px 72px; margin: 32px 0 16px; }
 .chiffres dt { color: var(--discret); }
-.chiffres dd { margin: 4px 0 0; color: var(--encre); font-size: 2.25rem; font-weight: 500; line-height: 1.2; letter-spacing: -.03em; font-variant-numeric: tabular-nums; }
+.chiffres dd { margin: 4px 0 0; color: var(--encre); font-size: 2.25rem; font-weight: 500; line-height: 1.2; letter-spacing: -.03em; }
 .repartition { max-width: 720px; }
 .repartition th, .repartition td { padding-left: 0; }
 .jauge { width: 60%; }
