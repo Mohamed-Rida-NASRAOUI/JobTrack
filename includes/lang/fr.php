@@ -46,8 +46,6 @@ return [
     // Tableau de bord
     'tableau_titre_un'        => '%d candidature à relancer',
     'tableau_titre_plusieurs' => '%d candidatures à relancer',
-    'tableau_regle_un'        => 'Sans réponse depuis au moins %d jour.',
-    'tableau_regle_plusieurs' => 'Sans réponse depuis au moins %d jours.',
     'tableau_rien_titre'      => 'Rien à relancer aujourd’hui',
     'tableau_rien_un'         => 'Une candidature apparaît ici après %d jour sans réponse.',
     'tableau_rien_plusieurs'  => 'Une candidature apparaît ici après %d jours sans réponse.',
@@ -75,24 +73,20 @@ return [
     'relance_note'       => 'Note',
     'relance_exemple'    => 'E-mail envoyé, appel…',
     'suppression_titre'  => 'Supprimer la candidature',
-    'suppression_aide'   => 'La candidature et ses relances seront effacées définitivement.',
     'confirmer_candidature' => 'Supprimer définitivement cette candidature et ses relances ?',
     'confirmer_relance'     => 'Supprimer cette relance ?',
 
     // Statistiques
-    'stats_total'      => 'Candidatures',
-    'stats_entretiens' => 'Entretiens obtenus',
-    'stats_taux'       => 'Taux de réponse',
-    'stats_taux_aide'  => 'Candidatures en Entretien, Acceptée ou Refusée, divisées par le total.',
+    'stats_entretiens_un'        => '%d entretien obtenu',
+    'stats_entretiens_plusieurs' => '%d entretiens obtenus',
+    'stats_taux'       => 'taux de réponse de %s %%',
+    'stats_taux_aide'  => 'Taux de réponse : candidatures en Entretien, Acceptée ou Refusée, divisées par le total.',
     'stats_repartition' => 'Répartition par statut',
     'nombre'           => 'Nombre',
-    'pourcentage'      => '%s %%',
 
     // Réglages et export
     'delai'          => 'Délai de relance, en jours',
-    'delai_aide'     => 'Une candidature passe en rouge après ce nombre de jours sans réponse.',
     'export_titre'   => 'Sauvegarder les données',
-    'export_aide'    => 'Deux fichiers CSV, à garder comme sauvegarde ou à ouvrir dans Excel.',
     'export_candidatures' => 'Exporter les candidatures',
     'export_relances'     => 'Exporter les relances',
     'export_csv'     => 'Exporter en CSV',

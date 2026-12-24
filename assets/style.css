@@ -23,7 +23,6 @@
     --vert: #14693f;
     --vert-fond: #e4f4ea;
     --bleu: #3a4bc4;
-    --bleu-fond: #eceefd;
 }
 
 * { box-sizing: border-box; }
@@ -56,7 +55,6 @@ h2 { margin: 0 0 12px; color: var(--encre); font-size: 1.125rem; font-weight: 60
 main > h2 { margin-top: 48px; }
 h1 + form { margin-top: 28px; }
 form > .discret { margin-top: 0; }
-.alerte { color: var(--rouge); }
 .discret { color: var(--discret); }
 .sous-titre { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; margin: 0 0 32px; overflow-wrap: anywhere; }
 .invisible { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
@@ -120,21 +118,12 @@ section + section { margin-top: 36px; padding-top: 28px; border-top: 1px solid v
 .historique strong { color: var(--encre); font-weight: 500; }
 .historique span { display: block; color: var(--discret); }
 
-/* Entreprise : pastille avec les initiales, puis le nom */
-.identite { display: flex; align-items: center; gap: 14px; }
-.identite > :last-child { min-width: 0; }
-.pastille { flex: none; display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; font-size: .75rem; font-weight: 600; letter-spacing: 0; }
-h1 .pastille { width: 48px; height: 48px; font-size: 1rem; }
-.teinte-1 { background: #dfe5fb; color: #35449b; }
-.teinte-2 { background: #d5ecee; color: #175b63; }
-.teinte-3 { background: #f6e6c8; color: #735010; }
-.teinte-4 { background: #eadff5; color: #623a8d; }
-.teinte-5 { background: #dcebd6; color: #35602a; }
-
 /* Tableaux */
 .defile { position: relative; margin-top: 24px; overflow-x: auto; }
 table { width: 100%; border-collapse: collapse; }
 th, td { padding: 13px 12px; text-align: left; vertical-align: middle; }
+th:first-child, td:first-child { padding-left: 0; }
+th:last-child, td:last-child { padding-right: 0; }
 th { padding-top: 8px; padding-bottom: 10px; color: var(--discret); font-size: .8125rem; font-weight: 400; white-space: nowrap; }
 tbody tr { border-top: 1px solid var(--trait); }
 tbody tr:last-child { border-bottom: 1px solid var(--trait); }
@@ -147,19 +136,16 @@ td .entreprise + .discret { font-size: .875rem; }
 .actions { white-space: nowrap; text-align: right; }
 .a-relancer .entreprise { color: var(--rouge); }
 
-/* Étiquettes */
-.statut, .alerte { display: inline-block; padding: 2px 8px; border-radius: 6px; font-size: .8125rem; font-weight: 500; white-space: nowrap; }
-.statut { background: var(--gris); color: var(--texte); }
-.statut.entretien { background: var(--bleu-fond); color: var(--bleu); }
-.statut.acceptee { background: var(--vert-fond); color: var(--vert); }
-.statut.refusee { background: none; box-shadow: inset 0 0 0 1px var(--trait); color: var(--discret); }
-.alerte { background: var(--rouge-fond); color: var(--rouge); }
-td .alerte { margin: 3px 0; }
+/* Statuts */
+.statut, .alerte { white-space: nowrap; }
+.statut.entretien { color: var(--bleu); }
+.statut.acceptee { color: var(--vert); }
+.statut.refusee { color: var(--discret); }
+.alerte { color: var(--rouge); font-weight: 500; }
+td .alerte { display: block; font-size: .875rem; }
 
 /* Statistiques */
-.chiffres { display: flex; flex-wrap: wrap; gap: 24px 72px; margin: 32px 0 16px; }
-.chiffres dt { color: var(--discret); }
-.chiffres dd { margin: 4px 0 0; color: var(--encre); font-size: 2.25rem; font-weight: 500; line-height: 1.2; letter-spacing: -.03em; }
+.bilan { margin: 0 0 6px; color: var(--encre); font-size: 1.25rem; }
 .repartition { max-width: 720px; }
 .repartition th, .repartition td { padding-left: 0; }
 .jauge { width: 60%; }
@@ -176,13 +162,14 @@ td .alerte { margin: 3px 0; }
     .colonnes { gap: 40px; }
     .a-droite { margin-left: 0; }
 
-    /* Le tableau devient une liste : entreprise, étiquettes, action */
+    /* Le tableau devient une liste : entreprise, statut, action */
     .defile thead, .defile td:nth-child(2), .defile td:nth-child(3), .defile td:nth-child(4) { display: none; }
     .defile table, .defile tbody { display: block; }
     .defile tr { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; padding: 14px 0; }
     .defile td { padding: 0; }
     .defile td:first-child { width: 100%; min-width: 0; }
     .repartition td { padding-right: 12px; }
+    td .alerte { display: inline; margin-left: 10px; }
 }
 @media (prefers-reduced-motion: no-preference) {
     .bouton, nav a, tbody tr, input, select, textarea { transition: background-color .12s, border-color .12s, color .12s; }

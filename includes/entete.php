@@ -14,7 +14,7 @@ $autre = $langue === 'fr' ? 'en' : 'fr';
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title><?= h($titre) ?> · JobTrack</title>
+    <title><?= h($titre) ?> - JobTrack</title>
     <link rel="stylesheet" href="assets/style.css?v=<?= filemtime(__DIR__ . '/../assets/style.css') ?>">
     <script src="assets/app.js" defer></script>
 </head>

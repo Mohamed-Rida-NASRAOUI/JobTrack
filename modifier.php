@@ -89,7 +89,7 @@ $enregistree['derniere_relance'] = $relances[0]['date_relance'] ?? null;
 $titre = $enregistree['entreprise'];
 require __DIR__ . '/includes/entete.php';
 ?>
-<h1 class="identite"><?= pastille($enregistree['entreprise']) ?><span><?= h($enregistree['entreprise']) ?></span></h1>
+<h1><?= h($enregistree['entreprise']) ?></h1>
 <p class="sous-titre">
     <?= h($enregistree['poste']) ?>
     <?php if (est_a_relancer($enregistree)): ?>
@@ -154,7 +154,6 @@ require __DIR__ . '/includes/entete.php';
 
 <section>
     <h2><?= h(t('suppression_titre')) ?></h2>
-    <p class="discret"><?= h(t('suppression_aide')) ?></p>
     <form method="post" action="modifier.php?id=<?= $id ?>" data-confirmer="<?= h(t('confirmer_candidature')) ?>">
         <?= champ_jeton() ?>
         <button class="bouton danger" name="action" value="supprimer"><?= h(t('supprimer')) ?></button>

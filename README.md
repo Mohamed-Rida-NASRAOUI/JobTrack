@@ -1,6 +1,6 @@
 # JobTrack
 
-[Français](#français) · [English](#english)
+[Français](#français) | [English](#english)
 
 ## Français
 

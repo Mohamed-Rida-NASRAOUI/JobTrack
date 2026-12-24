@@ -8,17 +8,17 @@ foreach ($pdo->query('SELECT statut, COUNT(*) AS nombre FROM candidatures GROUP 
 $total = array_sum($par_statut);
 $entretiens = (int) $pdo->query('SELECT COUNT(*) FROM candidatures WHERE entretien_obtenu = 1')->fetchColumn();
 $reponses = $par_statut['entretien'] + $par_statut['acceptee'] + $par_statut['refusee'];
-$taux = $total > 0 ? t('pourcentage', (string) round(100 * $reponses / $total)) : '–';
+$bilan = t('liste_vide');
+if ($total > 0) {
+    $taux = t('stats_taux', (string) round(100 * $reponses / $total));
+    $bilan = tn('resultats', $total) . ', ' . tn('stats_entretiens', $entretiens) . ', ' . $taux;
+}
 
 $titre = t('menu_stats');
 require __DIR__ . '/includes/entete.php';
 ?>
 <h1><?= h($titre) ?></h1>
-<dl class="chiffres">
-    <div><dt><?= h(t('stats_total')) ?></dt><dd><?= $total ?></dd></div>
-    <div><dt><?= h(t('stats_entretiens')) ?></dt><dd><?= $entretiens ?></dd></div>
-    <div><dt><?= h(t('stats_taux')) ?></dt><dd><?= h($taux) ?></dd></div>
-</dl>
+<p class="bilan"><?= h($bilan) ?></p>
 <p class="discret"><?= h(t('stats_taux_aide')) ?></p>
 
 <h2><?= h(t('stats_repartition')) ?></h2>

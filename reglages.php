@@ -23,15 +23,13 @@ require __DIR__ . '/includes/entete.php';
     <?= champ_jeton() ?>
     <div class="champ court">
         <label for="delai"><?= h(t('delai')) ?></label>
-        <input type="number" id="delai" name="delai" value="<?= h($valeur) ?>" min="1" max="365" required aria-describedby="aide-delai"<?= $erreur !== '' ? ' aria-invalid="true"' : '' ?>>
+        <input type="number" id="delai" name="delai" value="<?= h($valeur) ?>" min="1" max="365" required<?= $erreur !== '' ? ' aria-invalid="true"' : '' ?>>
         <?php if ($erreur !== ''): ?><span class="erreur-champ" role="alert"><?= h($erreur) ?></span><?php endif ?>
     </div>
-    <p class="discret" id="aide-delai"><?= h(t('delai_aide')) ?></p>
     <button class="bouton"><?= h(t('enregistrer')) ?></button>
 </form>
 
 <h2><?= h(t('export_titre')) ?></h2>
-<p class="discret"><?= h(t('export_aide')) ?></p>
 <p class="boutons">
     <a class="bouton secondaire" href="export.php"><?= h(t('export_candidatures')) ?></a>
     <a class="bouton secondaire" href="export.php?table=relances"><?= h(t('export_relances')) ?></a>

@@ -10,7 +10,6 @@ require __DIR__ . '/includes/entete.php';
 ?>
 <?php if ($lignes): ?>
 <h1 class="urgent"><?= h(tn('tableau_titre', count($lignes))) ?></h1>
-<p class="discret"><?= h(tn('tableau_regle', $delai)) ?> <a href="reglages.php"><?= h(t('changer_delai')) ?></a></p>
 <?php require __DIR__ . '/includes/tableau.php' ?>
 <?php else: ?>
 <h1><?= h(t('tableau_rien_titre')) ?></h1>

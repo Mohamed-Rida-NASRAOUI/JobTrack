@@ -46,8 +46,6 @@ return [
     // Dashboard
     'tableau_titre_un'        => '%d application to follow up',
     'tableau_titre_plusieurs' => '%d applications to follow up',
-    'tableau_regle_un'        => 'No reply for at least %d day.',
-    'tableau_regle_plusieurs' => 'No reply for at least %d days.',
     'tableau_rien_titre'      => 'Nothing to follow up today',
     'tableau_rien_un'         => 'An application appears here after %d day without a reply.',
     'tableau_rien_plusieurs'  => 'An application appears here after %d days without a reply.',
@@ -75,24 +73,20 @@ return [
     'relance_note'       => 'Note',
     'relance_exemple'    => 'Email sent, phone call…',
     'suppression_titre'  => 'Delete the application',
-    'suppression_aide'   => 'The application and its follow-ups will be permanently erased.',
     'confirmer_candidature' => 'Permanently delete this application and its follow-ups?',
     'confirmer_relance'     => 'Delete this follow-up?',
 
     // Statistics
-    'stats_total'      => 'Applications',
-    'stats_entretiens' => 'Interviews obtained',
-    'stats_taux'       => 'Response rate',
-    'stats_taux_aide'  => 'Applications in Interview, Accepted or Rejected, divided by the total.',
+    'stats_entretiens_un'        => '%d interview obtained',
+    'stats_entretiens_plusieurs' => '%d interviews obtained',
+    'stats_taux'       => '%s%% response rate',
+    'stats_taux_aide'  => 'Response rate: applications in Interview, Accepted or Rejected, divided by the total.',
     'stats_repartition' => 'Breakdown by status',
     'nombre'           => 'Count',
-    'pourcentage'      => '%s%%',
 
     // Settings and export
     'delai'          => 'Follow-up delay, in days',
-    'delai_aide'     => 'An application turns red after this many days without a reply.',
     'export_titre'   => 'Back up the data',
-    'export_aide'    => 'Two CSV files, to keep as a backup or open in Excel.',
     'export_candidatures' => 'Export applications',
     'export_relances'     => 'Export follow-ups',
     'export_csv'     => 'Export as CSV',
